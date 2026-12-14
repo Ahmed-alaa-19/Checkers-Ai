@@ -12,5 +12,6 @@ Interactive Checkers game built with Python and Pygame featuring an AI opponent 
 pip install -r requirements.txt
 python main.py
 
-## Author
+## Authors
 - **Ahmed Alaa Elsayed**
+- **shams eldin ahmed abdelmoneim**
